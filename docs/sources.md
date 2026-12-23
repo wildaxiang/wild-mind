@@ -10,9 +10,17 @@
 - [Munger 演讲整理](https://fs.blog/great-talks/psychology-human-misjudgment/)：第三方转录，奖励与惩罚、夜班案例；不是独立企业研究。
 - [Naval 访谈](https://nav.al/rich)：本人网站的产品和媒体杠杆讨论。实际应用举例不代表本人主张。
 
+## 可选增强版本
+
+以下版本于 2026-12-24 在隔离目录核对源码，再将原版或完整子包放到本机独立目录进行试验；**没有并入本仓库，也未配置为正式 Orca 依赖**。三者 GitHub 仓库元数据均标示 MIT，仍须逐项保留原许可并核对实际分发范围。
+
+- [Agent Reach `1571cbd`](https://github.com/Panniantong/Agent-Reach/tree/1571cbd75eab08709e5ae3781d9e14a2b0ffd893)：多渠道读取，接入现状与失败场景见[验收](evaluation.md#跨平台读取实测)。
+- [Scientific Agent Skills `e4e38c1`](https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/market-research-reports)：仅保留市场研究子包的原版参考、脚本、模板和许可；结构验证不等于事实核验。
+- [Book to Skill `43ef077`](https://github.com/virgiliojr94/book-to-skill/tree/43ef077690882592d4065562a1410372484c17e7)：仅在获准的资料加工时使用，生成结果仍须人工核对原文。其[安全公告](https://github.com/virgiliojr94/book-to-skill/blob/master/SECURITY-NOTICE.md)提醒不要使用冒名重新上传的项目。
+
 ## 相关项目调研
 
-下表为仓库及核对时的提交短号。检查了项目元数据与 README，未安装或执行上游项目。除最后一项外，GitHub 元数据均标示 MIT；不是逐文件的法律审查。
+下表为首版开发时核对的其他项目；其调研范围主要是仓库元数据、README，以及部分产品说明或 Skill 流程。Agent Reach、Scientific Agent Skills 和 Book to Skill 已在上节另列固定版本与本机实测结果，不能将这里的早期核对范围套用到它们。除最后一项外，下表所列 GitHub 仓库元数据均标示 MIT；不是逐文件的法律审查。
 
 | 项目 | 核对重点 |
 | --- | --- |
